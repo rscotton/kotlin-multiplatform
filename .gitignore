@@ -1,0 +1,26 @@
+# Gradle
+.gradle/
+**/build/
+local.properties
+
+# Kotlin Multiplatform
+.kotlin/
+
+# IntelliJ IDEA
+.idea/
+*.iml
+
+# Android
+.DS_Store
+/captures
+.externalNativeBuild
+.cxx
+
+# Xcode (for iOS targets)
+*.xcodeproj/xcuserdata/
+*.xcworkspace/xcuserdata/
+DerivedData/
+*.xcconfig
+# Cocoapods
+Pods/
+.bundle/
